@@ -3,7 +3,65 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>LiMa Vision — Philip Martin's distributor pro ČR</title>
+<title>LiMa Vision — Philip Martin's distributor pro ČR | Bioorganická kosmetika z Itálie</title>
+<meta name="description" content="LiMa Vision je oficiální distributor italské bioorganické kosmetiky Philip Martin's pro Českou republiku. Vlasová péče, pleťová kosmetika, pánská péče a wellness rituály pro salony, hotely a spa. Školení v ČR, certifikace, marketingová podpora." />
+<meta name="keywords" content="Philip Martin's, LiMa Vision, bioorganická kosmetika, distributor Philip Martins ČR, profesionální vlasová kosmetika, italská kosmetika, kosmetika pro salony, wellness kosmetika, přírodní kosmetika, Made of Italy" />
+<meta name="author" content="LiMa Vision" />
+<meta name="robots" content="index, follow" />
+<meta name="theme-color" content="#221812" />
+<link rel="canonical" href="https://www.limavision.cz/" />
+<link rel="icon" type="image/png" href="images/pm-mark.png" />
+<link rel="apple-touch-icon" href="images/pm-mark.png" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="LiMa Vision" />
+<meta property="og:title" content="LiMa Vision — Philip Martin's distributor pro ČR" />
+<meta property="og:description" content="Italská bioorganická kosmetika Philip Martin's pro salony, kosmetiky a wellness rezorty v České republice. Made of Italy." />
+<meta property="og:url" content="https://www.limavision.cz/" />
+<meta property="og:image" content="https://www.limavision.cz/images/pm-hero-beach.jpg" />
+<meta property="og:image:width" content="1080" />
+<meta property="og:image:height" content="1350" />
+<meta property="og:locale" content="cs_CZ" />
+<meta property="og:locale:alternate" content="en_US" />
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="LiMa Vision — Philip Martin's distributor pro ČR" />
+<meta name="twitter:description" content="Italská bioorganická kosmetika Philip Martin's pro salony, kosmetiky a wellness rezorty v České republice." />
+<meta name="twitter:image" content="https://www.limavision.cz/images/pm-hero-beach.jpg" />
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "LiMa Vision",
+  "url": "https://www.limavision.cz/",
+  "logo": "https://www.limavision.cz/images/PM-IMG-LIMA-LOGO.png",
+  "description": "Oficiální distributor italské bioorganické kosmetiky Philip Martin's pro Českou republiku.",
+  "email": "linda@limavision.cz",
+  "founder": { "@type": "Person", "name": "Linda Baizová" },
+  "areaServed": { "@type": "Country", "name": "Czech Republic" },
+  "brand": { "@type": "Brand", "name": "Philip Martin's", "slogan": "Made of Italy" },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "linda@limavision.cz",
+    "contactType": "sales",
+    "availableLanguage": ["Czech", "English"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LiMa Vision",
+  "url": "https://www.limavision.cz/",
+  "inLanguage": ["cs", "en"]
+}
+</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -123,6 +181,10 @@ p{font-size:16px;line-height:1.7;color:var(--white-soft)}
 .hero__bg{position:absolute;inset:0;overflow:hidden;background:var(--black-deep)}
 .hero__bg img{width:100%;height:100%;object-fit:cover;filter:brightness(0.5) saturate(1.15) sepia(0.08);transform:scale(1.04);animation:heroIn 1800ms cubic-bezier(.22,1,.36,1) forwards}
 @keyframes heroIn{to{transform:scale(1.0)}}
+.hero__slide{position:absolute;inset:0;opacity:0;transition:opacity 1.6s ease;will-change:opacity}
+.hero__slide.active{opacity:1}
+.hero__slide img{width:100%;height:100%;object-fit:cover;filter:brightness(0.5) saturate(1.15) sepia(0.08);transform:scale(1.06);transition:transform 9s linear}
+.hero__slide.active img{transform:scale(1.0)}
 .hero__overlay{position:absolute;inset:0;background:rgba(20,15,12,0.3)}
 .hero__overlay::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, transparent 75%, var(--black) 100%)}
 .hero__content{position:relative;z-index:2;padding:0 8vw;max-width:1400px}
@@ -246,8 +308,10 @@ section{position:relative}
 .brand-story__body{max-width:720px;margin:0 auto}
 .brand-story__body p{margin-bottom:20px;color:var(--gray-300);font-size:16px;line-height:1.8}
 .brand-story__link{margin-top:48px;display:inline-block}
+.brand-story__mark{margin-top:36px;display:flex;justify-content:center}
+.brand-story__mark img{width:56px;height:auto;opacity:0.85;filter:drop-shadow(0 0 18px rgba(181,120,74,0.25))}
 
-/* === MADE IN ITALY === */
+/* === MADE OF ITALY === */
 .italy{position:relative;padding:200px 5vw;text-align:center;overflow:hidden;background:var(--black-deep)}
 .italy__bg{position:absolute;inset:0}
 .italy__bg img{width:100%;height:100%;object-fit:cover;filter:brightness(0.35) saturate(0.9) sepia(0.1)}
@@ -563,8 +627,10 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero__bg">
-    <img src="https://static.wixstatic.com/media/eb8e91_ee368f193a834ce0a143d8ee5d3f0f73~mv2.jpg/v1/fill/w_1920,h_1080,al_c,q_85/eb8e91_ee368f193a834ce0a143d8ee5d3f0f73~mv2.jpg" alt="Philip Martin's hero" />
+  <div class="hero__bg" id="heroSlides">
+    <div class="hero__slide active"><img src="images/pm-hero-beach.jpg" alt="Philip Martin's — letní péče o vlasy a tělo" /></div>
+    <div class="hero__slide"><img src="images/pm-hero-seasalt.jpg" alt="Philip Martin's Sea Salt Spray — bioorganická kosmetika z Itálie" /></div>
+    <div class="hero__slide"><img src="images/pm-hero-shelf.jpg" alt="Philip Martin's — kolekce profesionální vlasové péče" /></div>
   </div>
   <div class="hero__overlay"></div>
   <div class="hero__content">
@@ -599,7 +665,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
   </div>
   <div class="worlds__row">
     <div class="world reveal">
-      <div class="world__img"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200&q=80" alt="Vlasy — kadeřnický salon" /></div>
+      <div class="world__img"><img src="images/pm-world-hair.jpg" alt="Vlasy — profesionální vlasová péče Philip Martin's" loading="lazy" /></div>
       <span class="world__num">— 01</span>
       <div class="world__content">
         <div class="world__title" data-cz="Vlasy" data-en="Hair">Vlasy</div>
@@ -608,7 +674,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
       </div>
     </div>
     <div class="world reveal">
-      <div class="world__img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=1200&q=80" alt="Pleť — péče o pleť" /></div>
+      <div class="world__img"><img src="images/pm-world-skin.jpg" alt="Pleť — ošetření pleti s Philip Martin's PHA a Mandelic Peel" loading="lazy" /></div>
       <span class="world__num">— 02</span>
       <div class="world__content">
         <div class="world__title" data-cz="Pleť" data-en="Skin">Pleť</div>
@@ -617,7 +683,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
       </div>
     </div>
     <div class="world reveal">
-      <div class="world__img"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1200&q=80" alt="Muži — pánská péče" /></div>
+      <div class="world__img"><img src="images/pm-world-men.jpg" alt="Muži — Philip Martin's Marvel Oil, pánská péče" loading="lazy" /></div>
       <span class="world__num">— 03</span>
       <div class="world__content">
         <div class="world__title" data-cz="Muži" data-en="Men">Muži</div>
@@ -626,7 +692,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
       </div>
     </div>
     <div class="world reveal">
-      <div class="world__img"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&q=80" alt="Wellness — spa rituál" /></div>
+      <div class="world__img"><img src="images/pm-world-wellness.jpg" alt="Wellness — Philip Martin's rituály pro hotely a spa" loading="lazy" /></div>
       <span class="world__num">— 04</span>
       <div class="world__content">
         <div class="world__title" data-cz="Wellness" data-en="Wellness">Wellness</div>
@@ -682,14 +748,18 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
       <div class="mag__hairline"></div>
       <h3 class="mag__title" data-cz="Jak se zrodila LiMa Vision" data-en="How LiMa Vision was born">Jak se zrodila LiMa Vision</h3>
       <div class="mag__body">
-        <p data-cz="Všechno začalo jednou krabicí. Když jsem poprvé otevřela balíček od Philip Martin's, dotkla jsem se každého produktu, jako by to byl šperk. Vůně, váha flakonu, textura obalu — věděla jsem okamžitě: tohle je moje řeč. Řeč pozornosti, péče a tichého luxusu." data-en="It all started with a single box. When I first opened a Philip Martin's package, I touched every product as if it were a piece of jewelry. The scent, the weight of the bottle, the texture of the packaging — I knew instantly: this is my language. The language of attention, care and quiet luxury.">Všechno začalo jednou krabicí. Když jsem poprvé otevřela balíček od Philip Martin's, dotkla jsem se každého produktu, jako by to byl šperk. Vůně, váha flakonu, textura obalu — věděla jsem okamžitě: tohle je moje řeč. Řeč pozornosti, péče a tichého luxusu.</p>
-        <p data-cz="Nechtěla jsem jen prodávat kosmetiku. Chtěla jsem přinést do Česka filosofii — přesvědčení, že krása začíná tam, kde končí kompromis. Že salon může být víc než služba. Že každý detail má význam." data-en="I didn't just want to sell cosmetics. I wanted to bring a philosophy to Czechia — the belief that beauty begins where compromise ends. That a salon can be more than a service. That every detail matters.">Nechtěla jsem jen prodávat kosmetiku. Chtěla jsem přinést do Česka filosofii — přesvědčení, že krása začíná tam, kde končí kompromis. Že salon může být víc než služba. Že každý detail má význam.</p>
+        <p data-cz="Mnoho let jsem hledala značku, za kterou bych mohla stát celým svým srdcem." data-en="For many years I searched for a brand I could stand behind with my whole heart.">Mnoho let jsem hledala značku, za kterou bych mohla stát celým svým srdcem.</p>
+        <p data-cz="Prošla jsem si cestou od tradiční profesionální kosmetiky plné chemických složek až po značky, které se označovaly jako přírodní. Každá z nich měla něco do sebe, ale vždy mi něco chybělo. Buď výsledky, složení, filozofie, nebo skutečný zážitek pro klienta." data-en="My journey took me from traditional professional cosmetics full of chemical ingredients to brands labelled as natural. Each had something to offer, but something was always missing. Either the results, the composition, the philosophy, or a true experience for the client.">Prošla jsem si cestou od tradiční profesionální kosmetiky plné chemických složek až po značky, které se označovaly jako přírodní. Každá z nich měla něco do sebe, ale vždy mi něco chybělo. Buď výsledky, složení, filozofie, nebo skutečný zážitek pro klienta.</p>
+        <p data-cz="Postupně jsem si začala klást otázku, zda vůbec existuje značka, která by dokázala spojit vysokou funkčnost, respekt k člověku, přírodě i smyslový zážitek do jednoho celku." data-en="Gradually I began to ask myself whether there even exists a brand capable of combining high performance, respect for people and nature, and a sensory experience into one whole.">Postupně jsem si začala klást otázku, zda vůbec existuje značka, která by dokázala spojit vysokou funkčnost, respekt k člověku, přírodě i smyslový zážitek do jednoho celku.</p>
+        <p data-cz="A pak jsem potkala Philip Martin&#8216;s." data-en="And then I met Philip Martin&#8216;s.">A pak jsem potkala Philip Martin's.</p>
+        <p data-cz="Dodnes si pamatuji své první setkání s touto značkou v Itálii. Už po několika minutách jsem věděla, že je jiná. Jiná filozofií, přístupem, kvalitou i tím, jak působí na všechny smysly. Byla to láska na první pohled, první dotek a první vůni." data-en="To this day I remember my first encounter with this brand in Italy. Within a few minutes I knew it was different. Different in philosophy, approach, quality and in how it affects all the senses. It was love at first sight, first touch and first scent.">Dodnes si pamatuji své první setkání s touto značkou v Itálii. Už po několika minutách jsem věděla, že je jiná. Jiná filozofií, přístupem, kvalitou i tím, jak působí na všechny smysly. Byla to láska na první pohled, první dotek a první vůni.</p>
+        <p data-cz="Najednou jsem našla přesně to, co jsem tak dlouho hledala. Nebo si možná tato značka našla mě." data-en="Suddenly I had found exactly what I had been looking for so long. Or perhaps this brand found me.">Najednou jsem našla přesně to, co jsem tak dlouho hledala. Nebo si možná tato značka našla mě.</p>
       </div>
     </div>
   </div>
   <div class="mag__row reverse">
     <div class="mag__portrait reveal" style="background:var(--charcoal-2)">
-      <img src="images/PM-IMG-VIZE.png" alt="Philip Martin's Pulse Collection" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.75) saturate(1.1)" />
+      <img src="images/pm-pulse.jpg" alt="Philip Martin's Pulse Collection — Limited Edition" style="width:100%;height:100%;object-fit:cover;filter:brightness(0.75) saturate(1.1)" loading="lazy" />
       <div class="mag__portrait-label" style="font-style:italic">Vize</div>
     </div>
     <div class="mag__content reveal">
@@ -697,8 +767,12 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
       <div class="mag__hairline"></div>
       <h3 class="mag__title" data-cz="Víc než distribuce" data-en="More than distribution">Víc než distribuce</h3>
       <div class="mag__body">
-        <p data-cz="LiMa Vision vznikla z touhy proměňovat obyčejné okamžiky v něco, co si pamatujete. Ráno, kávu, rozhovor s klientem — vždycky jde o pětadvacet detailů, které ostatní nevidí. A právě proto Philip Martin's — protože tahle značka ví, co dělá. Ne pro výnos. Pro lidi." data-en="LiMa Vision was born from the desire to transform ordinary moments into something you remember. A morning, a coffee, a conversation with a client — it's always about twenty-five details others don't see. That's why Philip Martin's — because this brand knows what it's doing. Not for revenue. For people.">LiMa Vision vznikla z touhy proměňovat obyčejné okamžiky v něco, co si pamatujete. Ráno, kávu, rozhovor s klientem — vždycky jde o pětadvacet detailů, které ostatní nevidí. A právě proto Philip Martin's — protože tahle značka ví, co dělá. Ne pro výnos. Pro lidi.</p>
-        <p data-cz="Dnes budujeme komunitu salonů a wellness center po celé České republice. Každý partner je vybraný osobně — ne podle obratu, ale podle toho, jaké klientky chce mít. Protože tohle není byznys. Tohle je poslání." data-en="Today we're building a community of salons and wellness centers across the Czech Republic. Every partner is personally selected — not by revenue, but by the kind of clients they want to have. Because this isn't business. This is a mission.">Dnes budujeme komunitu salonů a wellness center po celé České republice. Každý partner je vybraný osobně — ne podle obratu, ale podle toho, jaké klientky chce mít. Protože tohle není byznys. Tohle je poslání.</p>
+        <p data-cz="Philip Martin&#8216;s dokazuje, že není nutné dělat kompromisy mezi přírodou a výsledky. Je to systém, který přináší radost profesionálům, kteří s ním pracují, i klientům, kteří jeho účinky zažívají na vlastní kůži a vlasy." data-en="Philip Martin&#8216;s proves that no compromise is needed between nature and results. It is a system that brings joy to the professionals who work with it and to the clients who experience its effects on their own skin and hair.">Philip Martin's dokazuje, že není nutné dělat kompromisy mezi přírodou a výsledky. Je to systém, který přináší radost profesionálům, kteří s ním pracují, i klientům, kteří jeho účinky zažívají na vlastní kůži a vlasy.</p>
+        <p data-cz="Právě proto vznikla LiMa Vision." data-en="That is exactly why LiMa Vision was born.">Právě proto vznikla LiMa Vision.</p>
+        <p data-cz="Naším cílem není pouze distribuovat produkty. Chceme budovat komunitu profesionálů, kteří hledají kvalitu, autenticitu a dlouhodobý smysl své práce. Partnerů, kteří chtějí svým klientům nabídnout něco skutečně výjimečného." data-en="Our goal is not merely to distribute products. We want to build a community of professionals who seek quality, authenticity and long-term meaning in their work. Partners who want to offer their clients something truly exceptional.">Naším cílem není pouze distribuovat produkty. Chceme budovat komunitu profesionálů, kteří hledají kvalitu, autenticitu a dlouhodobý smysl své práce. Partnerů, kteří chtějí svým klientům nabídnout něco skutečně výjimečného.</p>
+        <p data-cz="Věříme, že krása není jen o výsledku. Je o zážitku, emocích, důvěře a radosti." data-en="We believe beauty is not only about the result. It is about experience, emotions, trust and joy.">Věříme, že krása není jen o výsledku. Je o zážitku, emocích, důvěře a radosti.</p>
+        <p data-cz="A přesně to Philip Martin&#8216;s přináší." data-en="And that is exactly what Philip Martin&#8216;s brings.">A přesně to Philip Martin's přináší.</p>
+        <p data-cz="Pokud hledáte značku, která je jedinečná, funkční a současně respektuje člověka i přírodu, možná jste právě našli to, co jsme před lety hledali i my." data-en="If you are looking for a brand that is unique, effective and at the same time respects both people and nature, you may have just found what we were searching for years ago, too.">Pokud hledáte značku, která je jedinečná, funkční a současně respektuje člověka i přírodu, možná jste právě našli to, co jsme před lety hledali i my.</p>
       </div>
     </div>
   </div>
@@ -746,18 +820,21 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
   </button>
   <div class="video-caption reveal" data-cz="Watch the story — 02:34" data-en="Watch the story — 02:34">Watch the story — 02:34</div>
   <div class="brand-story__body reveal" style="margin-top:80px">
-    <p data-cz="Philip Martin&#8216;s je italská značka bioorganické kosmetiky, kterou založil Mauro Trimigliozzi a pojmenoval ji po svých synech — Filippovi a Martinovi. Z toho vyplývá vše: rodinný rozměr, osobní vklad, závazek vůči dalším generacím." data-en="Philip Martin&#8216;s is an Italian bioorganic cosmetics brand founded by Mauro Trimigliozzi and named after his sons — Filippo and Martin. From this stems everything: a family dimension, personal investment, commitment to future generations.">Philip Martin's je italská značka bioorganické kosmetiky, kterou založil Mauro Trimigliozzi a pojmenoval ji po svých synech — Filippovi a Martinovi. Z toho vyplývá vše: rodinný rozměr, osobní vklad, závazek vůči dalším generacím.</p>
+    <p data-cz="Philip Martin&#8216;s je italská značka bioorganické kosmetiky, kterou založil Mauro Trimigliozzi a pojmenoval ji po svých dětech — synovi Filipovi a dceři Martině. Po třetím synovi, Tommym, je pojmenována akademie i dětská řada. Z toho vyplývá vše: rodinný rozměr, osobní vklad, závazek vůči dalším generacím." data-en="Philip Martin&#8216;s is an Italian bioorganic cosmetics brand founded by Mauro Trimigliozzi and named after his children — his son Filip and daughter Martina. The academy and the children&#8216;s line are named after his third son, Tommy. From this stems everything: a family dimension, personal investment, commitment to future generations.">Philip Martin's je italská značka bioorganické kosmetiky, kterou založil Mauro Trimigliozzi a pojmenoval ji po svých dětech — synovi Filipovi a dceři Martině. Po třetím synovi, Tommym, je pojmenována akademie i dětská řada. Z toho vyplývá vše: rodinný rozměr, osobní vklad, závazek vůči dalším generacím.</p>
     <p data-cz="Každá receptura vzniká v italských laboratořích z certifikovaných bioorganických ingrediencí. Žádné parabeny, žádné silikony, žádné kompromisy. Jen čistá, smyslná, bezpodmínečně luxusní péče." data-en="Every formula is created in Italian laboratories from certified bioorganic ingredients. No parabens, no silicones, no compromises. Just pure, sensual, unconditionally luxurious care.">Každá receptura vzniká v italských laboratořích z certifikovaných bioorganických ingrediencí. Žádné parabeny, žádné silikony, žádné kompromisy. Jen čistá, smyslná, bezpodmínečně luxusní péče.</p>
   </div>
   <a href="#philip-martins" data-route="philip-martins" class="link-gold brand-story__link reveal" data-cz-html="Pokračovat v příběhu <span class=&#8216;arrow&#8216;>→</span>" data-en-html="Continue the story <span class=&#8216;arrow&#8216;>→</span>">Pokračovat v příběhu <span class="arrow">→</span></a>
+  <div class="brand-story__mark reveal" aria-hidden="true">
+    <img src="images/pm-mark.png" alt="" />
+  </div>
 </section>
 
-<!-- MADE IN ITALY -->
+<!-- MADE OF ITALY -->
 <section class="italy">
   <div class="italy__bg"><img src="images/made-in-italy.jpg" alt="Philip Martin&#8217;s — Made of Italy" /></div>
   <div class="italy__content reveal">
     <span class="eyebrow">05 — ORIGIN</span>
-    <h2 data-cz-html="Made in <span class=&#8216;shimmer-text&#8216;>Italy</span>" data-en-html="Made in <span class=&#8216;shimmer-text&#8216;>Italy</span>">Made in <span class="shimmer-text">Italy</span></h2>
+    <h2 data-cz-html="Made of <span class=&#8216;shimmer-text&#8216;>Italy</span>" data-en-html="Made of <span class=&#8216;shimmer-text&#8216;>Italy</span>">Made of <span class="shimmer-text">Italy</span></h2>
     <p class="italy__body" data-cz="Itálie není jen místo na mapě. Je to způsob myšlení — přesvědčení, že krása stojí za pomalost, že detail rozhoduje, že tradice a inovace mohou kráčet ruku v ruce. Philip Martin&#8216;s vyrábí v Itálii, protože jinde to prostě nejde." data-en="Italy isn&#8216;t just a place on the map. It&#8216;s a way of thinking — the belief that beauty deserves slowness, that detail decides, that tradition and innovation can walk hand in hand. Philip Martin&#8216;s manufactures in Italy because nowhere else will do.">Itálie není jen místo na mapě. Je to způsob myšlení — přesvědčení, že krása stojí za pomalost, že detail rozhoduje, že tradice a inovace mohou kráčet ruku v ruce. Philip Martin's vyrábí v Itálii, protože jinde to prostě nejde.</p>
   </div>
 </section>
@@ -879,7 +956,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
     <div class="benefit reveal">
       <span class="benefit__num">— 02</span>
       <h3 class="benefit__title" data-cz="Vzdělávání a školení" data-en="Education & training">Vzdělávání a školení</h3>
-      <p class="benefit__desc" data-cz="Pravidelná školení s italskými trenéry, technické workshopy a hloubkové znalosti produktů. Vaše tým se učí přímo u zdroje." data-en="Regular trainings with Italian trainers, technical workshops and deep product knowledge. Your team learns directly from the source.">Pravidelná školení s italskými trenéry, technické workshopy a hloubkové znalosti produktů. Vaše tým se učí přímo u zdroje.</p>
+      <p class="benefit__desc" data-cz="Pravidelná školení s italskými trenéry přímo v České republice, technické workshopy a hloubkové znalosti produktů. Váš tým se učí přímo u zdroje." data-en="Regular trainings with Italian trainers directly in the Czech Republic, technical workshops and deep product knowledge. Your team learns directly from the source.">Pravidelná školení s italskými trenéry přímo v České republice, technické workshopy a hloubkové znalosti produktů. Váš tým se učí přímo u zdroje.</p>
     </div>
     <div class="benefit reveal">
       <span class="benefit__num">— 03</span>
@@ -944,7 +1021,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
     </div>
     <ul class="support__list reveal">
       <li><div><strong data-cz="Kompletní katalog" data-en="Full catalog">Kompletní katalog</strong><span data-cz="Přístup ke všem řadám Philip Martin&#8216;s — vlasy, pleť, muži, wellness." data-en="Access to all Philip Martin&#8216;s lines — hair, skin, men, wellness.">Přístup ke všem řadám Philip Martin's — vlasy, pleť, muži, wellness.</span></div></li>
-      <li><div><strong data-cz="Školení techniků" data-en="Technician training">Školení techniků</strong><span data-cz="Dvoudenní intenzivní workshop pro váš tým, certifikace pro každého stylistu." data-en="Two-day intensive workshop for your team, certification for every stylist.">Dvoudenní intenzivní workshop pro váš tým, certifikace pro každého stylistu.</span></div></li>
+      <li><div><strong data-cz="Školení techniků" data-en="Technician training">Školení techniků</strong><span data-cz="Intenzivní workshop pro váš tým, certifikace pro každého stylistu." data-en="Intensive workshop for your team, certification for every stylist.">Intenzivní workshop pro váš tým, certifikace pro každého stylistu.</span></div></li>
       <li><div><strong data-cz="In-store displeje" data-en="In-store displays">In-store displeje</strong><span data-cz="Designové stojany, testery, edukativní materiály — vše v souladu s brand guidelines." data-en="Designed stands, testers, educational materials — all aligned with brand guidelines.">Designové stojany, testery, edukativní materiály — vše v souladu s brand guidelines.</span></div></li>
       <li><div><strong data-cz="Foto a video assets" data-en="Photo & video assets">Foto a video assets</strong><span data-cz="Knihovna profesionálních materiálů pro váš web, sociální sítě, kampaně." data-en="A library of professional materials for your website, socials, campaigns.">Knihovna profesionálních materiálů pro váš web, sociální sítě, kampaně.</span></div></li>
       <li><div><strong data-cz="Map listing & PR" data-en="Map listing & PR">Map listing & PR</strong><span data-cz="Pozice ve veřejné mapě partnerů a v naší komunikaci s klienty." data-en="A spot on our public partner map and in our client communications.">Pozice ve veřejné mapě partnerů a v naší komunikaci s klienty.</span></div></li>
@@ -1029,11 +1106,15 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
         </select>
       </div>
       <div class="field full">
+        <label data-cz="S jakou kosmetikou aktuálně pracujete?" data-en="What cosmetics do you currently work with?">S jakou kosmetikou aktuálně pracujete?</label>
+        <input type="text">
+      </div>
+      <div class="field full">
         <label data-cz="Krátká zpráva" data-en="Short message">Krátká zpráva</label>
         <textarea rows="3"></textarea>
       </div>
       <button type="submit" class="btn btn--filled form-submit full" data-cz-html="Odeslat poptávku <span class=&#8216;arrow&#8216;>→</span>" data-en-html="Submit inquiry <span class=&#8216;arrow&#8216;>→</span>">Odeslat poptávku <span class="arrow">→</span></button>
-      <p class="form-note full" data-cz="Linda se vám ozve do 48 hodin." data-en="Linda will get back to you within 48 hours.">Linda se vám ozve do 48 hodin.</p>
+      <p class="form-note full" data-cz-html="Linda se vám ozve do 48 hodin. Nebo napište přímo na <a href=&quot;mailto:linda@limavision.cz&quot; style=&quot;color:var(--gold)&quot;>linda@limavision.cz</a>" data-en-html="Linda will get back to you within 48 hours. Or write directly to <a href=&quot;mailto:linda@limavision.cz&quot; style=&quot;color:var(--gold)&quot;>linda@limavision.cz</a>">Linda se vám ozve do 48 hodin. Nebo napište přímo na <a href="mailto:linda@limavision.cz" style="color:var(--gold)">linda@limavision.cz</a></p>
     </form>
   </div>
 </section>
@@ -1050,7 +1131,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
     </div>
     <div class="faq-item" onclick="toggleFaq(this)">
       <div class="faq-item__q"><h4 data-cz="Je školení v ceně partnerství?" data-en="Is training included in the partnership?">Je školení v ceně partnerství?</h4><div class="faq-item__icon">+</div></div>
-      <div class="faq-item__a" data-cz="Ano. Úvodní dvoudenní školení a všechna pravidelná školení během roku jsou zahrnuta. Investujeme do partnerů, kteří investují do nás." data-en="Yes. The initial two-day training and all regular trainings during the year are included. We invest in partners who invest in us.">Ano. Úvodní dvoudenní školení a všechna pravidelná školení během roku jsou zahrnuta. Investujeme do partnerů, kteří investují do nás.</div>
+      <div class="faq-item__a" data-cz="Ano. Úvodní školení a všechna pravidelná školení během roku jsou zahrnuta. Investujeme do partnerů, kteří investují do nás." data-en="Yes. The initial training and all regular trainings during the year are included. We invest in partners who invest in us.">Ano. Úvodní školení a všechna pravidelná školení během roku jsou zahrnuta. Investujeme do partnerů, kteří investují do nás.</div>
     </div>
     <div class="faq-item" onclick="toggleFaq(this)">
       <div class="faq-item__q"><h4 data-cz="Jak dlouho trvá onboarding?" data-en="How long does onboarding take?">Jak dlouho trvá onboarding?</h4><div class="faq-item__icon">+</div></div>
@@ -1258,7 +1339,7 @@ footer{background:var(--black-deep);padding:120px 5vw 48px;border-top:1px solid 
   <div class="blog-grid">
     <div class="blog-card reveal" onclick="">
       <div class="blog-card__img">
-        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80" alt="Rituál péče" />
+        <img src="images/pm-mud.jpg" alt="Philip Martin's Redrain a Redetox — rituál péče" loading="lazy" />
       </div>
       <div class="blog-card__body">
         <div class="blog-card__date">15. 05. 2026</div>
@@ -1603,6 +1684,19 @@ document.querySelectorAll('.filter-chip').forEach(c=>{
     c.classList.add('active');
   });
 });
+
+// ============ HERO SLIDESHOW ============
+(function(){
+  const slides = document.querySelectorAll('#heroSlides .hero__slide');
+  if(slides.length > 1){
+    let current = 0;
+    setInterval(()=>{
+      slides[current].classList.remove('active');
+      current = (current + 1) % slides.length;
+      slides[current].classList.add('active');
+    }, 6000);
+  }
+})();
 </script>
 </body>
 </html>
